@@ -1,9 +1,23 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"clonediff": "کلون فرق ݙیکھو",
+	"clonediff-desc": "[[Special:CloneDiff|خاص صفحہ]] ݙیندی ہے جیہڑا منتظماں کوں موجودہ وکی تے ٻئی وکی دے صفحیاں وچ فرق ݙیکھݨ، تے صفحے درآمد کرݨ دی اجازت ݙیندا ہے۔",
+	"clonediff-docu": "ناں تھاں تے/یا کیٹیگری چُݨو تے سارے فرق ݙیکھݨ کیتے \"{{int:clonediff-continue}}\" دباؤ۔",
+	"clonediff-nonamespace": "تُہاکوں ناں تھاں یا کیٹیگری (یا ݙوہیں) چُݨݨا چاہیدے۔",
+	"clonediff-categorysearch": "صرف کیٹیگری وچ بدلو:",
+	"clonediff-choosepagesforimport": "ہیٹھ ݙتے صفحیاں وچوں کوئی درآمد کرو:",
+	"clonediff-invertselections": "چُݨ الٹاؤ",
 	"clonediff-import": "اندر گھن آؤ",
-	"clonediff-continue": "جاری رکھو"
+	"clonediff-success": "{{PLURAL:$1|ہک صفحہ|$1 صفحے}} درآمد تھیسی۔",
+	"clonediff-nosuchcategory": "\"$1\" ناں نال کُئی کیٹیگری موجود کائنی۔",
+	"clonediff-return": "فارم تے واپس ونڄو۔",
+	"clonediff-continue": "جاری رکھو",
+	"clonediff-editsummary": "CloneDiff راہیں ٻئی وکی توں درآمد کرو",
+	"right-clonediff": "پوری وکی تے متن دیاں تبدیلیاں کرو",
+	"action-clonediff": "ساری وکی تے سٹرنگ بدلاؤ"
 }
